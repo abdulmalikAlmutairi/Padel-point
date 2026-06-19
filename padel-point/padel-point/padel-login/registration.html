@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padel Point - Register</title>
+
+  <style>
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #0b1d33;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f3a93b;
+}
+
+.container {
+    min-height: calc(100vh - 82px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background: linear-gradient(rgba(11, 29, 51, 0.75), rgba(11, 29, 51, 0.75)),
+                url('https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=1200') no-repeat center center/cover;
+}
+
+.account-box {
+    width: 460px;
+    background-color: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    border: 2px solid #0056b3;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+.account-box h1 {
+    text-align: center;
+    color: #0b1d33;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.account-box p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 12px;
+    border-radius: 25px;
+    border: 2px solid #0056b3;
+    background-color: #fff;
+    color: #0b1d33;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabs button.active,
+.tabs button:hover {
+    background-color: #0056b3;
+    color: #0b1d33;
+}
+
+.form {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form.active {
+    display: flex;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    background-color: #f8fafc;
+}
+
+.input-group input:focus {
+    border-color: #0056b3;
+}
+
+.input-group input.error {
+    border-color: #e63946;
+    background-color: #fff2f2;
+}
+
+.error-message {
+    color: #e63946;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.main-btn {
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #0056b3;
+    color: #0b1d33;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #0b1d33;
+    color: #fff;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #0b1d33;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-home:hover {
+    color: #0056b3;
+}
+
+.success-message {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #d1fae5;
+    color: #065f46;
+    border-radius: 10px;
+    text-align: center;
+    display: none;
+    font-weight: bold;
+}
+
+.success-message.show {
+    display: block;
+}
+
+ .logo-img {
+    width: 220px;
+    display: block;
+    margin: 0 auto 15px;
+}
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="../index.HTML" class="logo">PADEL POINT</a>
+
+    <nav class="nav-links">
+      <a href="../index.HTML">Home</a>
+      <a href="../products/products.html">Products</a>
+      <a href="../About Us/about-us.html">About Us</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="account-box">
+      <img src="../logo.png" alt="Padel Point Logo" class="logo-img">
+      <p>Create a new account or login if you already have one.</p>
+
+      <div class="tabs">
+        <button id="registerTab" class="active" onclick="showRegister()">Create Account</button>
+        <button id="loginTab" onclick="showLogin()">Login</button>
+      </div>
+
+      <form id="registerForm" class="form active">
+        <div class="input-group">
+          <input id="fullName" type="text" placeholder="Full Name">
+          <div id="fullNameError" class="error-message">Full name is required.</div>
+        </div>
+
+        <div class="input-group">
+          <input id="regUsername" type="text" placeholder="Username">
+          <div id="regUsernameError" class="error-message">Username is required.</div>
+        </div>
+
+        <div class="input-group">
+          <input id="regEmail" type="email" placeholder="Email">
+          <div id="regEmailError" class="error-message">Please enter a valid email.</div>
+        </div>
+
+        <div class="input-group">
+  <input id="regPhone" type="text" placeholder="05********" pattern="05[013-9][0-9]{7}">
+  <div id="regPhoneError" class="error-message">Phone number is required.</div>
+</div>
+
+<div class="input-group">
+  <input id="regCity" type="text" placeholder="City">
+  <div id="regCityError" class="error-message">City is required.</div>
+</div>
+
+        <div class="input-group">
+          <input id="regPassword" type="password" placeholder="Password">
+          <div id="regPasswordError" class="error-message">Password is required.</div>
+        </div>
+
+        <div class="input-group">
+          <input id="confirmPassword" type="password" placeholder="Confirm Password">
+          <div id="confirmPasswordError" class="error-message">Passwords do not match.</div>
+        </div>
+
+        <button class="main-btn" type="submit">Create Account</button>
+        <div id="registerSuccess" class="success-message">Account created successfully!</div>
+      </form>
+
+      <form id="loginForm" class="form">
+        <div class="input-group">
+          <input id="loginUsername" type="text" placeholder="Username">
+          <div id="loginUsernameError" class="error-message">Username is required.</div>
+        </div>
+
+        <div class="input-group">
+          <input id="loginPassword" type="password" placeholder="Password">
+          <div id="loginPasswordError" class="error-message">Password is required.</div>
+        </div>
+
+        <button class="main-btn" type="submit">Login</button>
+        <div id="loginSuccess" class="success-message">Login successful!</div>
+        <div id="loginWrong" class="error-message">Username or password is incorrect.</div>
+      </form>
+
+      <a href="../index.HTML" class="back-home">← Back to Home</a>
+    </div>
+  </div>
+
+  <script>
+   function showRegister() {
+  document.getElementById("registerForm").classList.add("active");
+  document.getElementById("loginForm").classList.remove("active");
+  document.getElementById("registerTab").classList.add("active");
+  document.getElementById("loginTab").classList.remove("active");
+}
+
+function showLogin() {
+  document.getElementById("loginForm").classList.add("active");
+  document.getElementById("registerForm").classList.remove("active");
+  document.getElementById("loginTab").classList.add("active");
+  document.getElementById("registerTab").classList.remove("active");
+}
+
+function showError(inputId, errorId, message) {
+  document.getElementById(inputId).classList.add("error");
+  const error = document.getElementById(errorId);
+  error.textContent = message;
+  error.classList.add("show");
+}
+
+function clearError(inputId, errorId) {
+  document.getElementById(inputId).classList.remove("error");
+  document.getElementById(errorId).classList.remove("show");
+}
+
+function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let valid = true;
+
+  const fullName = document.getElementById("fullName").value.trim();
+  const username = document.getElementById("regUsername").value.trim();
+  const email = document.getElementById("regEmail").value.trim();
+  const phone = document.getElementById("regPhone").value.trim();
+  const city = document.getElementById("regCity").value.trim();
+  const password = document.getElementById("regPassword").value;
+  const confirmPassword = document.getElementById("confirmPassword").value;
+
+  clearError("fullName", "fullNameError");
+  clearError("regUsername", "regUsernameError");
+  clearError("regEmail", "regEmailError");
+  clearError("regPhone", "regPhoneError");
+  clearError("regCity", "regCityError");
+  clearError("regPassword", "regPasswordError");
+  clearError("confirmPassword", "confirmPasswordError");
+
+  if (fullName === "") {
+    showError("fullName", "fullNameError", "Full name is required.");
+    valid = false;
+  }
+
+  if (username === "") {
+    showError("regUsername", "regUsernameError", "Username is required.");
+    valid = false;
+  }
+
+  if (email === "") {
+    showError("regEmail", "regEmailError", "Email is required.");
+    valid = false;
+  } else if (!isValidEmail(email)) {
+    showError("regEmail", "regEmailError", "Please enter a valid email.");
+    valid = false;
+  }
+
+  if (phone === "") {
+    showError("regPhone", "regPhoneError", "Phone number is required.");
+    valid = false;
+  }
+
+if (city === "") {
+  showError("regCity", "regCityError", "City is required.");
+  valid = false;
+}
+
+  if (password === "") {
+    showError("regPassword", "regPasswordError", "Password is required.");
+    valid = false;
+  }
+
+  if (confirmPassword === "") {
+    showError("confirmPassword", "confirmPasswordError", "Please confirm your password.");
+    valid = false;
+  } else if (password !== confirmPassword) {
+    showError("confirmPassword", "confirmPasswordError", "Passwords do not match.");
+    valid = false;
+  }
+
+  if (!valid) return;
+
+  let formData = new FormData();
+  formData.append("full_name", fullName);
+  formData.append("username", username);
+  formData.append("email", email);
+  formData.append("phone", phone);
+  formData.append("city", city);
+  formData.append("password", password);
+
+  fetch("php/register.php", {
+    method: "POST",
+    body: formData
+  })
+  .then(res => res.json())
+  .then(data => {
+    if (data.success) {
+      document.getElementById("registerSuccess").textContent = data.message;
+      document.getElementById("registerSuccess").classList.add("show");
+
+      setTimeout(function() {
+    window.location.href = "../index.HTML";
+}, 1200);
+    } else {
+      showError("regUsername", "regUsernameError", data.message);
+    }
+  });
+});
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let valid = true;
+
+  const username = document.getElementById("loginUsername").value.trim();
+  const password = document.getElementById("loginPassword").value;
+
+  clearError("loginUsername", "loginUsernameError");
+  clearError("loginPassword", "loginPasswordError");
+
+  document.getElementById("loginWrong").classList.remove("show");
+  document.getElementById("loginSuccess").classList.remove("show");
+
+  if (username === "") {
+    showError("loginUsername", "loginUsernameError", "Username is required.");
+    valid = false;
+  }
+
+  if (password === "") {
+    showError("loginPassword", "loginPasswordError", "Password is required.");
+    valid = false;
+  }
+
+  if (!valid) return;
+
+  let formData = new FormData();
+  formData.append("username", username);
+  formData.append("password", password);
+
+  fetch("php/login.php", {
+    method: "POST",
+    body: formData
+  })
+  .then(res => res.json())
+  .then(data => {
+    if (data.success) {
+      document.getElementById("loginSuccess").textContent = data.message;
+      document.getElementById("loginSuccess").classList.add("show");
+    } else {
+      document.getElementById("loginWrong").textContent = data.message;
+      document.getElementById("loginWrong").classList.add("show");
+    }
+  });
+});
+  </script>
+
+</body>
+</html>

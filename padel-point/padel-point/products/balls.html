@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padel Balls</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 0; color: #333; background-color: #f8fafc; }
+  header { background-color: #fff; padding: 15px 40px; border-bottom: 1px solid #eaeaea; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+  .logo { justify-self: start; }
+  .logo img { height: 40px; display: block; }
+  nav { justify-self: center; display: flex; gap: 50px; }
+  nav a { text-decoration: none; color: #000; font-weight: 500; font-size: 15px; text-transform: uppercase; position: relative; padding-bottom: 5px; transition: color 0.3s ease; }
+  nav a.active { font-weight: 800; color: #0066ff; }
+  nav a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: 0; left: 50%; background-color: #0066ff; transition: all 0.3s ease; transform: translateX(-50%); }
+  nav a:hover { color: #0066ff; }
+  nav a:hover::after, nav a.active::after { width: 100%; }
+  .page-title { text-align: center; margin: 40px 0 20px; font-size: 2.5rem; }
+  .container { max-width: 1200px; margin: 0 auto 60px; padding: 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+  .card { background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); transition: transform 0.2s ease; }
+  .card:hover { transform: translateY(-5px); }
+  .card-img { height: 300px; background-color: #e2e8f0; overflow: hidden; }
+  .card-img img { width: 100%; height: 100%; object-fit: cover; }
+  .card-content { padding: 24px; text-align: center; }
+  .card-title { margin: 0 0 12px; font-size: 1.5rem; font-weight: 600; }
+  .price { font-size: 1.5rem; font-weight: 700; color: #0066ff; }
+  .bottomInfo{max-width: 1200px; margin: 40px auto 80px; padding: 0 20px;}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.HTML" class="logo"><img src="../logo.png" alt="Store Logo"></a>
+  <nav>
+    <a href="rackets.html">Padel rackets</a>
+    <a href="bags.html">Padel bags</a>
+    <a href="balls.html" class="active">Padel balls</a> </nav>
+  <div></div>
+</header>
+
+<h1 class="page-title">Padel Balls</h1>
+
+<div class="container">
+  <div class="grid">
+    <div class="card">
+      <div class="card-img"><img src="balls_1.jpg" alt="Bullpadel Balls"></div>
+      <div class="card-content">
+        <h2 class="card-title">Bullpadel Next Pro 3 Ball Tube</h2>
+        <div class="price">45 SAR</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img"><img src="balls_2.jpg" alt="Wilsonv Balls"></div>
+      <div class="card-content">
+        <h2 class="card-title">Wilson Padel X3 Ball 3 Ball Tube</h2>
+        <div class="price">40 SAR</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img"><img src="balls_3.jpg" alt="Dunlop pack"></div>
+      <div class="card-content">
+        <h2 class="card-title">Dunlop Pro Padel Bi-Pack 2x3 Ball Tube</h2>
+        <div class="price">75 SAR</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bottomInfo">
+<h2>Padel balls of the best quality for more fun on the court</h2>
+<p>Besides that Padel racket Padel balls are of course the basic requirement for playing padel. you will find a wide range of padel tennis balls at fair prices.</p>
+</div>
+</body>
+</html>

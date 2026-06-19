@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padel Store - Home</title>
+<style>
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f4;
+  }
+
+  /* Updated Header Styles */
+  header {
+    background-color: #fff;
+    padding: 15px 40px;
+    border-bottom: 1px solid #eaeaea;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  }
+
+  .logo {
+    justify-self: start;
+  }
+
+  .logo img {
+    height: 40px; 
+    display: block;
+  }
+
+  /* Navigation with new spacing and hover animation */
+  nav {
+    justify-self: center;
+    display: flex;
+    gap: 50px;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    font-size: 15px;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+  }
+  
+  /* The line that appears on hover */
+  nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #0066ff;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+  }
+
+  nav a:hover {
+    color: #0066ff;
+  }
+
+  nav a:hover::after {
+    width: 100%;
+  }
+
+  /* Hero Section Styles */
+.hero-container {
+    display: block;
+    text-decoration: none;
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 71px); 
+    background-image: url('racket.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 50%);
+    display: flex;
+    align-items: flex-end;
+    padding: 50px;
+  }
+
+  .hero-text {
+    color: #fff;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+    margin: 0 0 10px 0;
+  }
+
+  .save-btn {
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    background-color: #0066ff;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+  }
+  
+  .save-btn:hover {
+    background-color: #0052cc;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.HTML" class="logo"> 
+    <img src="../logo.png" alt="Store Logo"> 
+  </a>
+  
+  <nav>
+    <a href="rackets.html">Padel rackets</a>
+    <a href="bags.html">Padel bags</a>
+    <a href="balls.html">Padel balls</a>
+  </nav>
+
+  <div></div>
+</header>
+
+<a href="rackets.html" class="hero-container">
+  <div class="hero-overlay">
+    <div class="hero-text">
+      <h1>Save up to 40% in the eid sales</h1>
+    </div>
+    <div class="save-btn">Save now! ➔</div>
+  </div>
+</a>
+
+</body>
+</html>

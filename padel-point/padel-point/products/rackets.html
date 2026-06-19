@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padel Rackets</title>
+<style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 0; color: #333; background-color: #f8fafc; }
+    header { background-color: #fff; padding: 15px 40px; border-bottom: 1px solid #eaeaea; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+    .logo { justify-self: start; }
+    .logo img { height: 40px; display: block; }
+    nav { justify-self: center; display: flex; gap: 50px; }
+    nav a { text-decoration: none; color: #000; font-weight: 500; font-size: 15px; text-transform: uppercase; position: relative; padding-bottom: 5px; transition: color 0.3s ease; }
+    nav a.active { font-weight: 800; color: #0066ff; }
+    nav a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: 0; left: 50%; background-color: #0066ff; transition: all 0.3s ease; transform: translateX(-50%); }
+    nav a:hover { color: #0066ff; }
+    /* Keeps the line on hover AND active page */
+    nav a:hover::after, nav a.active::after { width: 100%; }
+    .page-title { text-align: center; margin: 40px 0 20px; font-size: 2.5rem; }
+    .container { max-width: 1200px; margin: 0 auto 60px; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+    .card { background: #ffffff; border-radius: 12px; position: relative; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); transition: transform 0.2s ease; }
+    .card:hover { transform: translateY(-5px); }
+    .card-img { height: 300px; background-color: #e2e8f0; overflow: hidden; }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .card-content { padding: 24px; text-align: center; }
+    .card-title { margin: 0 0 12px; font-size: 1.5rem; font-weight: 600; }
+    /* the price after discount*/
+    .price { font-size: 1.5rem; font-weight: 700; color: #0066ff; }
+    /*for the save*/
+    .old-price {text-decoration: line-through; color: #94a3b8; font-size: 1.1rem; margin-right: 8px; font-weight: 500;}
+    /*for the red discount symbol*/
+    .discount-badge {position: absolute; top: 12px; left: 12px; background-color: #ef4444; /* The red color */ color: white; padding: 4px 12px; border-radius: 9999px; /* Makes it pill-shaped */ font-weight: 700; font-size: 0.9rem; z-index: 10;}
+    /*the information in the bottom*/
+    .bottomInfo{max-width: 1200px; margin: 40px auto 80px; padding: 0 20px;}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.HTML" class="logo"><img src="../logo.png" alt="Store Logo"></a>
+  <nav>
+    <a href="rackets.html" class="active">Padel rackets</a> <!-- Active class makes it so it stays active when u click on the site-->
+    <a href="bags.html">Padel bags</a>
+    <a href="balls.html">Padel balls</a>
+  </nav>
+  <div></div>
+</header>
+
+<h1 class="page-title">Padel Rackets</h1>
+
+<div class="container">
+  <div class="grid">
+    <div class="card">
+    <div class="discount-badge">-20%</div>
+      <div class="card-img"><img src="racket_1.jpg" alt="adidas Racket"></div>
+      <div class="card-content">
+        <h2 class="card-title">adidas bisoke carbon</h2>
+        <span class="old-price">650 SAR</span>
+        <div class="price">520 SAR</div>
+      </div>
+    </div>
+    <div class="card">
+    <div class="discount-badge">-39%</div>
+      <div class="card-img"><img src="racket_2.jpg" alt="nox Racket"></div>
+      <div class="card-content">
+        <h2 class="card-title">NOX FUTURE 12K ALUM HYBRID</h2>
+        <span class="old-price">540 SAR</span>
+        <div class="price">329.4 SAR</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img"><img src="racket_3.jpg" alt="Wilson Racket"></div>
+      <div class="card-content">
+        <h2 class="card-title">Wilson Bela LS V3</h2>
+        <div class="price">250 SAR</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bottomInfo">
+  <h2>Find Your Perfect Padel Racket</h2>
+  <p>Padel rackets are vital to playing the sport, obviously. Whether you are a beginner or an experienced player, a rather defensive player or more the attacking type, you will find a wide range of padel rackets for every taste and requirement in our padel shop. Discover the latest models, as well as timeless classics by all the well-known brands!</p>
+  <p>Our selection of quality padel rackets includes the models of renowned padel specialists choose the racket that fits your level and style of play and also the preferred weight and balance point it should have.</p>
+</div>
+</body>
+</html>

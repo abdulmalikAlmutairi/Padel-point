@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Booking</title>
+<style>
+/* Reset defaults and set font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page wrapper layout with background image */
+body {
+    background-image: url('bookingbackground.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- NAVIGATION BAR STYLES --- */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(5px); 
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    width: 100%;
+}
+
+/* Gives the left and right sides equal space to perfectly center the middle links */
+.navbar-left,
+.navbar-right {
+    flex: 1;
+    display: flex;
+}
+
+.navbar-right {
+    justify-content: flex-end;
+}
+
+.logo img {
+    display: block;
+    width: 150px;
+    height: auto;
+}
+
+/* Keeps the navigation menu exactly in the center */
+.nav-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Navigation links styling */
+.nav-links a {
+    color: #555555;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+    padding: 5px 10px;
+    white-space: nowrap;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #0066cc;
+}
+
+/* --- MAIN CARD STYLES --- */
+.page-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Extra-large container box styling */
+.card-container {
+    background-color: #ffffff;
+    padding: 60px 55px; /* Maximum internal layout breathing room */
+    border-radius: 20px; /* Enhanced rounded modern edges */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+    width: 100%;
+    max-width: 540px; /* Increased from 440px to 540px */
+}
+
+/* Extra-large action buttons */
+.btn-primary {
+    display: block;
+    background-color: #0066cc;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 20px 30px; /* Deep layout click area */
+    border-radius: 12px; /* Smooth corner tracking */
+    font-weight: 700; /* Bolder visibility text */
+    font-size: 22px; /* Distinct font layout pop */
+    transition: all 0.3s ease;
+}
+
+.btn-primary:not(:last-child) {
+    margin-bottom: 25px; /* Clean gap spacing between large elements */
+}
+
+/* Smooth hover animation for buttons */
+.btn-primary:hover {
+    background-color: #004499;
+    transform: translateY(-3px); /* Pronounced dynamic hover lift */
+    box-shadow: 0 6px 15px rgba(0, 102, 204, 0.25);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+    <!-- Centered Links Navbar -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <div class="logo">
+                <a href="../index.HTML"><img src="logo.png" alt="Store Logo"></a>
+            </div>
+        </div>
+        
+        <nav class="nav-links">
+            <a href="../index.HTML">Home</a>
+            <a href="../Products/products.html">Products</a>
+            <a href="../About Us/about-us.html">About Us</a>
+        </nav>
+        
+        <!-- Empty container acts as a counterweight to keep center alignment perfect -->
+        <div class="navbar-right"></div>
+    </header>
+
+    <!-- Centered Content Card -->
+    <main class="page-content">
+        <div class="card-container">
+            <a href="newbooking.php" class="btn-primary">New Booking</a>
+            <a href="previousbooking.php" class="btn-primary">View Previous Bookings</a>
+        </div>
+    </main>
+
+</body>
+</html>

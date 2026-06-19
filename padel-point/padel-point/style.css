@@ -1,0 +1,257 @@
+/* تنسيقات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/*تنسيق شريط التنقل العلوي*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #0b1d33;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h2 {
+    color: #fff;
+    font-size: 24px;
+}
+
+.nav-links a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* تمييز الصفحة الحالية باللون الذهبي */
+.nav-links a.active, .nav-links a:hover {
+    color: #f3a93b; 
+}
+
+/* زر التسجيل */
+.register-btn {
+    background-color: #0056b3;
+    color: #fff;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 20px;
+    border: 2px solid #f3a93b;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #f3a93b;
+    color: #0b1d33;
+}
+
+/* تنسيق سيكشن واجهة الملعب  */
+.hero-section {
+    background: linear-gradient(rgba(11, 29, 51, 0.7), rgba(11, 29, 51, 0.7)), 
+                url('https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=1200') no-repeat center center/cover;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+/* زر الحجز الكبير */
+.cta-btn {
+    background-color: #f3a93b;
+    color: #0b1d33;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(243, 169, 59, 0.4);
+}
+
+.cta-btn:hover {
+    background-color: #fff;
+    transform: scale(1.05);
+}
+
+/* تنسيق سيكشن المميزات الأربعة  */
+.features-section {
+    background-color: #fff;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.features-section h2 {
+    font-size: 26px;
+    color: #0b1d33;
+    margin-bottom: 30px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 200px;
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+}
+
+.feature-box .icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.feature-box h3 {
+    font-size: 14px;
+    color: #0b1d33;
+    font-weight: bold;
+}
+
+/*تنسيق الفوتر*/
+.footer {
+    background-color: #071424;
+    color: #ccc;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.contact-info strong {
+    display: block;
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.contact-info span {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.social-icons a {
+    color: #f3a93b;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 600;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+   /* حاوية قائمة المساعدة لمنع الاختفاء الفوري */
+/* حاوية قائمة المساعدة - تضمن ثبات العنصر */
+.dropdown-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* المربع المنسدل - تم إزاحته بالكامل لليمين */
+.padel-dropdown {
+    position: absolute;
+    top: 100%;          /* يظهر أسفل كلمة Help تماماً */
+    right: 0;           /* محاذاة الحافة اليمنى للمربع مع الحافة اليمنى لكلمة Help (يدفعه لليمين) */
+    width: 150px;       /* الحجم الصغير الدقيق */
+    background-color: #ffffff;
+    padding: 12px 16px; 
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.15); 
+    border-radius: 4px; 
+    z-index: 1000;
+    text-align: left;
+    margin-top: 0;
+    padding-top: 8px;   /* مسافة أمان بدون فجوة */
+    
+    /* إخفاء القائمة تلقائياً في الوضع الافتراضي */
+    display: none; 
+}
+
+/* إظهار القائمة فوراً عند مرور الماوس (Hover) */
+.dropdown-wrapper:hover .padel-dropdown {
+    display: block;
+}
+
+/* تنسيق العنوان الداخلي للمربع (Help) */
+.padel-dropdown h3 {
+    font-size: 13px; 
+    font-weight: 600;
+    color: #111111;
+    margin-top: 0;
+    margin-bottom: 10px; 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* إعدادات القائمة والروابط الداخلية */
+.padel-dropdown ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.padel-dropdown li {
+    margin-bottom: 8px; 
+}
+
+.padel-dropdown li:last-child {
+    margin-bottom: 0;
+}
+
+/* تصميم الروابط الداخلية */
+.padel-dropdown a {
+    text-decoration: none;
+    color: #666666; 
+    font-size: 11px; 
+    font-weight: 400;
+    display: block;
+    transition: color 0.15s ease, padding-left 0.15s ease;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* تأثير مرور الماوس فوق الروابط */
+.padel-dropdown a:hover {
+    color: #000000 !important;
+    padding-left: 2px; 
+}

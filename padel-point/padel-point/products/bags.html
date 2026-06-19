@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padel Bags</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 0; color: #333; background-color: #f8fafc; }
+  header { background-color: #fff; padding: 15px 40px; border-bottom: 1px solid #eaeaea; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+  .logo { justify-self: start; }
+  .logo img { height: 40px; display: block; }
+  nav { justify-self: center; display: flex; gap: 50px; }
+  nav a { text-decoration: none; color: #000; font-weight: 500; font-size: 15px; text-transform: uppercase; position: relative; padding-bottom: 5px; transition: color 0.3s ease; }
+  nav a.active { font-weight: 800; color: #0066ff; }
+  nav a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: 0; left: 50%; background-color: #0066ff; transition: all 0.3s ease; transform: translateX(-50%); }
+  nav a:hover { color: #0066ff; }
+  nav a:hover::after, nav a.active::after { width: 100%; }
+  .page-title { text-align: center; margin: 40px 0 20px; font-size: 2.5rem; }
+  .container { max-width: 1200px; margin: 0 auto 60px; padding: 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+  .card { background: #ffffff; border-radius: 12px;position: relative; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); transition: transform 0.2s ease; }
+  .card:hover { transform: translateY(-5px); }
+  .card-img { height: 300px; background-color: #e2e8f0; overflow: hidden; }
+  .card-img img { width: 100%; height: 100%; object-fit: cover; }
+  .card-content { padding: 24px; text-align: center; }
+  .card-title { margin: 0 0 12px; font-size: 1.5rem; font-weight: 600; }
+  .price { font-size: 1.5rem; font-weight: 700; color: #0066ff; }
+  .old-price {text-decoration: line-through; color: #94a3b8; font-size: 1.1rem; margin-right: 8px; font-weight: 500;}
+  .discount-badge {position: absolute; top: 12px; left: 12px; background-color: #ef4444; /* The red color */ color: white; padding: 4px 12px; border-radius: 9999px; /* Makes it pill-shaped */ font-weight: 700; font-size: 0.9rem; z-index: 10;}
+  .bottomInfo{max-width: 1200px; margin: 40px auto 80px; padding: 0 20px;}
+
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.HTML" class="logo"><img src="../logo.png" alt="Store Logo"></a>
+  <nav>
+    <a href="rackets.html">Padel rackets</a>
+    <a href="bags.html" class="active">Padel bags</a> <a href="balls.html">Padel balls</a>
+  </nav>
+  <div></div>
+</header>
+
+<h1 class="page-title">Padel Bags</h1>
+
+<!--here are the procuts-->
+<div class="container">
+  <div class="grid">
+    <div class="card">
+      <div class="discount-badge">-15%</div>
+      <div class="card-img"><img src="bag_1.png" alt="NOX bag"></div>
+      <div class="card-content">
+        <h2 class="card-title">NOX Open Series Padel Racket Bag</h2>
+        <span class="old-price">350 SAR</span>
+        <div class="price">297.5 SAR</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img"><img src="bag_2.png" alt="adidas bag"></div>
+      <div class="card-content">
+        <h2 class="card-title">ADIDAS Control White 2026 Racket bag</h2>
+        <div class="price">180 SAR</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img"><img src="bag_3.png" alt="bullpadel bag"></div>
+      <div class="card-content">
+        <h2 class="card-title">Bullpadel CASUAL Racket bag </h2>
+        <div class="price">220 SAR</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bottomInfo">
+  <h2>Padel bags for all your equipment</h2>
+  <p>Padel players often have a lot of equipment that needs to be transported safely, dry and comfortably to and from the court. After all you do not want your padel accessories to get damaged.</p>
+</div>
+</body>
+</html>
